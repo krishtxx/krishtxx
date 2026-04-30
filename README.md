@@ -11,9 +11,8 @@
 
 ### 🛡️ Cybersecurity Enthusiast | B.Tech CSE (2nd Year) | Ethical Hacker in the Making
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
-[![Visitor Count](https://komarev.com/ghpvc/?username=your-username&style=for-the-badge&color=red)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnashashank/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishtxx)
 
 </div>
 
@@ -83,20 +82,6 @@ My goal isn't just to learn — it's to **spread knowledge**, build a community,
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Krishna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF0000&text_color=FFFFFF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0000&text_color=FFFFFF)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=radical&hide_border=true&background=0D1117&ring=FF0000&fire=FF6600&currStreakLabel=FFFFFF)
-
-</div>
-
----
-
 ## 🛡️ Certifications
 
 | Certification | Issuer | Status |
@@ -112,8 +97,8 @@ My goal isn't just to learn — it's to **spread knowledge**, build a community,
 
 I'm always open to connecting with fellow learners, cybersecurity enthusiasts, and developers. Let's grow together! 💬
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![GitHub Follow](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnashashank/)
+[![GitHub Follow](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishtxx)
 
 </div>
 
